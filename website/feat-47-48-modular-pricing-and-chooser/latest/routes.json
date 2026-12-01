@@ -35,6 +35,11 @@
     "route": "/_includes/pricing-tier.html"
   },
   {
+    "id": "14fae0452504",
+    "file": "_includes/status-cta.html",
+    "route": "/_includes/status-cta.html"
+  },
+  {
     "id": "03d799cbc535",
     "file": "_layouts/default.html",
     "route": "/_layouts/default.html"

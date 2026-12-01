@@ -7,7 +7,7 @@
     <!-- Meta-tag CSP is a fallback for GitHub Pages; frame-ancestors is enforced via _headers, not here. -->
     <meta
       http-equiv="Content-Security-Policy"
-      content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: https:; font-src 'self'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests"
+      content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data: https:; font-src 'self'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests"
     />
     <meta http-equiv="X-Content-Type-Options" content="nosniff" />
     <meta http-equiv="X-Frame-Options" content="DENY" />
@@ -37,7 +37,7 @@
     <link rel="icon" type="image/png" sizes="16x16" href="../favicon-16x16.png" />
     <link rel="apple-touch-icon" sizes="180x180" href="../apple-touch-icon.png" />
     <link rel="alternate" type="application/rss+xml" title="DollhouseMCP Blog Feed" href="../blog/feed.xml" />
-    <link rel="stylesheet" href="../assets/css/atelier.css?v=20261201a" />
+    <link rel="stylesheet" href="../assets/css/atelier.css?v=20261202a" />
   </head>
   <body>
     <div class="page-noise" aria-hidden="true"></div>
@@ -86,7 +86,7 @@
                 <strong>AI Supervision Gateway</strong>
                 <span class="status-badge status-early-access">Early access</span>
               </span>
-              <span class="products-menu-tagline">Deterministic Gatekeeper supervision, approval queues, and audit trails for autonomous AI agents.</span>
+              <span class="products-menu-tagline">Deterministic Gatekeeper supervision, approval queues, and audit logs for autonomous AI agents.</span>
             </a>
           
         
@@ -108,7 +108,7 @@
                 <strong>Enterprise</strong>
                 <span class="status-badge status-live">Available now</span>
               </span>
-              <span class="products-menu-tagline">100+ seats, dedicated or single-tenant deployment, custom SLAs, and enterprise procurement.</span>
+              <span class="products-menu-tagline">100+ seats, dedicated deployment planning, custom SLAs, and enterprise procurement.</span>
             </a>
           
         
@@ -133,14 +133,17 @@
 
 
     <main id="main-content">
-      <section class="atelier-hero">
+      
+
+
+<section class="atelier-hero">
   <div class="hero-grid">
     <div class="reveal">
       <span class="hero-kicker">Pricing &amp; modular platform</span>
       <h1>Start free. Add hosted sync, supervision, and adapters when you need them.</h1>
       <p class="lead">
-        Run Local Open Source (AGPL-3.0) free forever, or choose the Hosted Platform for encrypted multi-device sync,
-        hosted permission hooks, audit history, and team governance.
+        Run Local Open Source (AGPL-3.0) free locally, or choose the Hosted Platform for encrypted multi-device sync,
+        hosted permission hooks, workspace history, and team governance.
       </p>
       <div class="hero-actions">
         <a
@@ -186,12 +189,13 @@
         <p class="eyebrow">Hosted platform plans</p>
         <h2 class="section-heading" id="hosted-plans-heading">Individual and team plans</h2>
         <p class="section-subtle">
-          Every hosted account starts free or with a 30-day no-card Pro trial. Switch between monthly and annual billing
-          to compare per-seat savings.
+          Every hosted account starts free or with a 30-day no-card Pro trial. Switch between
+          monthly and annual billing to compare savings.
         </p>
       </div>
 
-      <div class="billing-toggle" role="group" aria-label="Billing interval" data-billing-toggle>
+      <fieldset class="billing-toggle" data-billing-toggle>
+        <legend class="sr-only">Billing interval</legend>
         <button
           class="billing-toggle-btn"
           type="button"
@@ -206,15 +210,14 @@
           data-billing-interval="annual"
           aria-pressed="true"
         >
-          Annual <span class="billing-save-pill">Save 20%</span>
+          Annual <span class="billing-save-pill">Save up to 22%</span>
         </button>
-      </div>
+      </fieldset>
     </div>
 
     <div class="pricing-grid reveal">
       
         
-
 
 
 <article class="card card-core pricing-card" data-tier-id="free" data-status="live">
@@ -254,23 +257,32 @@
     
     <li>Unlimited deterministic Gatekeeper checks</li>
     
-    <li>Always-on portable portfolio export</li>
+    <li>Portable portfolio export in open file formats</li>
     
   </ul>
 
   <div class="pricing-card-foot">
-    <a
-      class="button button-secondary pricing-cta"
-      href="https://mcp.dollhousemcp.com/signup?plan=free&interval=annual"
-      
-      data-signup-link
-      data-signup-base="https://mcp.dollhousemcp.com/signup"
-      data-plan-key="free"
-      
-      
-    >
-      Start free hosted account
-    </a>
+    
+
+
+
+
+
+
+
+<a
+  class="button button-secondary pricing-cta"
+  href="https://mcp.dollhousemcp.com/signup?plan=free&interval=annual"
+  
+  data-signup-link
+  data-signup-base="https://mcp.dollhousemcp.com/signup"
+  data-plan-key="free"
+  
+  
+>
+  Start free hosted account
+</a>
+
     
     <p class="pricing-microcopy">No credit card required. Export your portfolio anytime.</p>
     
@@ -279,7 +291,6 @@
 
       
         
-
 
 
 <article class="card card-core pricing-card pricing-card-featured" data-tier-id="pro" data-status="live">
@@ -295,7 +306,7 @@
 
   <div class="pricing-card-head">
     <h3>Pro</h3>
-    <p class="pricing-tagline">Full hosted sync, hosted permission hooks, audit history, and priority runtime capacity.</p>
+    <p class="pricing-tagline">Expanded hosted sync, hosted permission hooks, workspace history, and priority support.</p>
   </div>
 
   <div
@@ -321,23 +332,32 @@
     
     <li>Multi-client profile sync across Claude, Cursor, VS Code, and CLI</li>
     
-    <li>30-day billing grace period and one-click full export</li>
+    <li>Portable portfolio export and billing grace window</li>
     
   </ul>
 
   <div class="pricing-card-foot">
-    <a
-      class="button button-primary pricing-cta"
-      href="https://mcp.dollhousemcp.com/signup?plan=pro&interval=annual"
-      
-      data-signup-link
-      data-signup-base="https://mcp.dollhousemcp.com/signup"
-      data-plan-key="pro"
-      
-      
-    >
-      Start free 30-day Pro trial
-    </a>
+    
+
+
+
+
+
+
+
+<a
+  class="button button-primary pricing-cta"
+  href="https://mcp.dollhousemcp.com/signup?plan=pro&interval=annual"
+  
+  data-signup-link
+  data-signup-base="https://mcp.dollhousemcp.com/signup"
+  data-plan-key="pro"
+  
+  
+>
+  Start free 30-day Pro trial
+</a>
+
     
     <p class="pricing-microcopy">No credit card required for your 30-day trial.</p>
     
@@ -346,7 +366,6 @@
 
       
         
-
 
 
 <article class="card card-protocol pricing-card" data-tier-id="team" data-status="early_access">
@@ -384,25 +403,34 @@
     
     <li>Role-based access controls and org-wide Gatekeeper policies</li>
     
-    <li>Centralized audit logs across every connected MCP client</li>
+    <li>Centralized audit logs across connected MCP clients</li>
     
-    <li>Eligible for 10% 2-module discount or $52/seat Business bundle</li>
+    <li>Eligible for multi-module bundle discounts below</li>
     
   </ul>
 
   <div class="pricing-card-foot">
-    <a
-      class="button button-secondary pricing-cta"
-      href="https://mcp.dollhousemcp.com/signup?plan=team&interval=annual&intent=early-access"
-      
-      data-signup-link
-      data-signup-base="https://mcp.dollhousemcp.com/signup"
-      data-plan-key="team"
-      data-signup-intent="early-access"
-      
-    >
-      Request Team early access
-    </a>
+    
+
+
+
+
+
+
+
+<a
+  class="button button-secondary pricing-cta"
+  href="https://mcp.dollhousemcp.com/signup?plan=team&interval=annual&intent=early-access"
+  
+  data-signup-link
+  data-signup-base="https://mcp.dollhousemcp.com/signup"
+  data-plan-key="team"
+  data-signup-intent="early-access"
+  
+>
+  Request Team early access
+</a>
+
     
     <p class="pricing-microcopy">Combine with Supervision Gateway or MCP-AQL Adapters below.</p>
     
@@ -411,7 +439,6 @@
 
       
         
-
 
 
 <article class="card card-tooling pricing-card" data-tier-id="business" data-status="early_access">
@@ -435,14 +462,14 @@
     data-price-display
     data-price-monthly="65"
     data-price-annual="52"
-    data-monthly-note="Save $12/seat/mo vs. $77 à la carte monthly"
-    data-annual-note="Save $10/seat/mo vs. $62 à la carte annual"
+    data-monthly-note="Billed monthly (saves $12/seat/mo vs. à la carte)"
+    data-annual-note="Billed annually (save 20% vs. monthly; saves $10/seat/mo vs. à la carte)"
   >
     <div class="pricing-figure">
       <span class="pricing-value" data-price-value>$52</span>
       <span class="pricing-unit">/ seat / month</span>
     </div>
-    <p class="pricing-note" data-price-note>Save $10/seat/mo vs. $62 à la carte annual</p>
+    <p class="pricing-note" data-price-note>Billed annually (save 20% vs. monthly; saves $10/seat/mo vs. à la carte)</p>
   </div>
 
   <ul class="pricing-features">
@@ -451,27 +478,36 @@
     
     <li>Dollhouse AI Supervision Gateway with unlimited deterministic checks</li>
     
-    <li>MCP-AQL Hosted Adapters as they roll out</li>
+    <li>MCP-AQL Hosted Adapters as connectors launch</li>
     
-    <li>Consolidated billing, priority support, and 30-day grace period</li>
+    <li>Consolidated billing, priority support, and grace-period export</li>
     
   </ul>
 
   <div class="pricing-card-foot">
-    <a
-      class="button button-secondary pricing-cta"
-      href="https://mcp.dollhousemcp.com/signup?plan=business-bundle&interval=annual&intent=early-access"
-      
-      data-signup-link
-      data-signup-base="https://mcp.dollhousemcp.com/signup"
-      data-plan-key="business-bundle"
-      data-signup-intent="early-access"
-      
-    >
-      Request Business Bundle early access
-    </a>
     
-    <p class="pricing-microcopy">Includes all 3 seat-based modules on one consolidated invoice.</p>
+
+
+
+
+
+
+
+<a
+  class="button button-secondary pricing-cta"
+  href="https://mcp.dollhousemcp.com/signup?plan=business-bundle&interval=annual&intent=early-access"
+  
+  data-signup-link
+  data-signup-base="https://mcp.dollhousemcp.com/signup"
+  data-plan-key="business-bundle"
+  data-signup-intent="early-access"
+  
+>
+  Request Business Bundle early access
+</a>
+
+    
+    <p class="pricing-microcopy">Includes all seat-based modules on one consolidated invoice as each rolls out.</p>
     
   </div>
 </article>
@@ -488,14 +524,15 @@
       <h2 class="section-heading" id="modules-heading">Add specialized capabilities as they launch</h2>
       <p class="section-subtle">
         Pick individual modules à la carte, combine any two for 10% off,
-        or bundle all three in Business for $52/seat/month billed annually.
-        Status badges reflect live availability transparently.
+        or bundle all three in Business Bundle for $52/seat/month
+        billed annually. Status badges reflect live vs. early-access and upcoming availability transparently.
       </p>
     </div>
 
     <div class="card-grid module-slot-grid reveal">
       
         
+
 
 
 
@@ -512,8 +549,9 @@
     <p class="module-tagline">Hosted portfolio sync, multi-device access, Gatekeeper permissions, and team collaboration.</p>
   </div>
 
-  <p class="module-description">Manage personas, skills, templates, agents, memories, and ensembles across every MCP client with encrypted cloud sync, version history, and organization policy controls.</p>
+  <p class="module-description">Manage personas, skills, templates, agents, memories, and ensembles across every MCP client with hosted sync, version history, and organization policy controls.</p>
 
+  
   
   <div
     class="module-price-strip"
@@ -532,25 +570,34 @@
     
     <li>Encrypted hosted portfolio synced across every device and MCP client</li>
     
-    <li>Hosted Gatekeeper permission hooks and retained audit history</li>
+    <li>Hosted Gatekeeper permission hooks and workspace audit history</li>
     
-    <li>Shared team libraries, role controls, and org-wide policy templates</li>
+    <li>Shared team libraries, role controls, and org-wide policy templates (Team early access)</li>
     
   </ul>
 
   <div class="module-slot-foot">
-    <a
-      class="button button-primary"
-      href="https://mcp.dollhousemcp.com/signup?plan=pro&interval=annual"
-      
-      data-signup-link
-      data-signup-base="https://mcp.dollhousemcp.com/signup"
-      data-plan-key="pro"
-      
-      
-    >
-      Start 30-day free Pro trial
-    </a>
+    
+
+
+
+
+
+
+
+<a
+  class="button button-primary"
+  href="https://mcp.dollhousemcp.com/signup?plan=pro&interval=annual"
+  
+  data-signup-link
+  data-signup-base="https://mcp.dollhousemcp.com/signup"
+  data-plan-key="pro"
+  
+  
+>
+  Start free 30-day Pro trial
+</a>
+
     
     <a class="chooser-text-link" href="../building-blocks.html">Explore architecture</a>
     
@@ -559,6 +606,7 @@
 
       
         
+
 
 
 
@@ -572,11 +620,12 @@
 
   <div class="module-slot-head">
     <h3>Dollhouse AI Supervision Gateway</h3>
-    <p class="module-tagline">Deterministic Gatekeeper supervision, approval queues, and audit trails for autonomous AI agents.</p>
+    <p class="module-tagline">Deterministic Gatekeeper supervision, approval queues, and audit logs for autonomous AI agents.</p>
   </div>
 
-  <p class="module-description">Supervise agent tool calls in real time with unlimited deterministic Gatekeeper checks, human-in-the-loop escalation queues, and tamper-evident audit logs while bringing your own model keys.</p>
+  <p class="module-description">Supervise agent tool calls with unlimited deterministic Gatekeeper checks, human-in-the-loop escalation queues, and compliance-ready audit trails while bringing your own model keys.</p>
 
+  
   
   <div
     class="module-price-strip"
@@ -584,10 +633,10 @@
     data-price-monthly="42"
     data-price-annual="34"
     data-monthly-note="Billed monthly per seat"
-    data-annual-note="Billed annually per seat (save 20%)"
+    data-annual-note="Billed annually per seat (save 19%)"
   >
     <strong class="module-price-figure"><span data-price-value>$34</span> <span class="pricing-unit">/ seat / month</span></strong>
-    <span class="module-price-note" data-price-note>Billed annually per seat (save 20%)</span>
+    <span class="module-price-note" data-price-note>Billed annually per seat (save 19%)</span>
   </div>
   
 
@@ -602,18 +651,27 @@
   </ul>
 
   <div class="module-slot-foot">
-    <a
-      class="button button-secondary"
-      href="https://mcp.dollhousemcp.com/signup?plan=supervision-gateway&interval=annual&intent=early-access"
-      
-      data-signup-link
-      data-signup-base="https://mcp.dollhousemcp.com/signup"
-      data-plan-key="supervision-gateway"
-      data-signup-intent="early-access"
-      
-    >
-      Request early access
-    </a>
+    
+
+
+
+
+
+
+
+<a
+  class="button button-secondary"
+  href="https://mcp.dollhousemcp.com/signup?plan=supervision-gateway&interval=annual&intent=early-access"
+  
+  data-signup-link
+  data-signup-base="https://mcp.dollhousemcp.com/signup"
+  data-plan-key="supervision-gateway"
+  data-signup-intent="early-access"
+  
+>
+  Request early access
+</a>
+
     
     <a class="chooser-text-link" href="../agent-runtime.html">Explore architecture</a>
     
@@ -622,6 +680,7 @@
 
       
         
+
 
 
 
@@ -640,6 +699,7 @@
 
   <p class="module-description">Expose external APIs, repositories, and internal tools through unified Create, Read, Update, Delete, and Execute endpoints with runtime introspection and server-side policy binding.</p>
 
+  
   
   <div
     class="module-price-strip"
@@ -660,18 +720,27 @@
     
     <li>Server-side schema validation and Gatekeeper permission binding</li>
     
-    <li>Eliminates local adapter maintenance and credential sprawl</li>
+    <li>Reduces local adapter maintenance and laptop credential sprawl</li>
     
   </ul>
 
   <div class="module-slot-foot">
-    <a
-      class="button button-secondary"
-      href="mailto:contact@dollhousemcp.com?subject=MCP-AQL%20Hosted%20Adapters%20Waitlist"
-      
-    >
-      Join waitlist
-    </a>
+    
+
+
+
+
+
+
+
+<a
+  class="button button-secondary"
+  href="mailto:contact@dollhousemcp.com?subject=MCP-AQL%20Hosted%20Adapters%20Waitlist"
+  
+>
+  Join waitlist
+</a>
+
     
     <a class="chooser-text-link" href="../mcp-aql.html">Explore architecture</a>
     
@@ -680,6 +749,7 @@
 
       
         
+
 
 
 
@@ -693,36 +763,45 @@
 
   <div class="module-slot-head">
     <h3>Enterprise & Dedicated</h3>
-    <p class="module-tagline">100+ seats, dedicated or single-tenant deployment, custom SLAs, and enterprise procurement.</p>
+    <p class="module-tagline">100+ seats, dedicated deployment planning, custom SLAs, and enterprise procurement.</p>
   </div>
 
-  <p class="module-description">Tailored commercial deployment for organizations with 100+ seats or strict compliance requirements, including dedicated tenancy, SAML SSO, SCIM provisioning, custom retention, and direct engineering support.</p>
+  <p class="module-description">Sales-assisted commercial contracts for organizations with 100+ seats or custom security and procurement needs, including custom retention and roadmap priority for dedicated tenancy and SSO.</p>
 
   
   <div class="module-price-strip">
     <strong class="module-price-figure">Custom annual pricing</strong>
-    <span class="module-price-note">100+ seats &middot; Dedicated or single-tenant deployment</span>
+    <span class="module-price-note">100+ seats &middot; Enterprise sales-assisted contract</span>
   </div>
   
 
   <ul class="pricing-features">
     
-    <li>100+ seats, volume pricing, and consolidated procurement</li>
+    <li>100+ seats, volume pricing, and consolidated procurement paperwork</li>
     
-    <li>Dedicated single-tenant hosting with SAML SSO and SCIM</li>
+    <li>Planned Enterprise roadmap: dedicated tenancy, SAML SSO, and SCIM</li>
     
-    <li>Custom SLAs, compliance exports, and bespoke commercial licensing</li>
+    <li>Custom SLAs, DPA options, and commercial licensing terms</li>
     
   </ul>
 
   <div class="module-slot-foot">
-    <a
-      class="button button-primary"
-      href="mailto:contact@dollhousemcp.com?subject=DollhouseMCP%20Enterprise%20Inquiry"
-      
-    >
-      Contact enterprise sales
-    </a>
+    
+
+
+
+
+
+
+
+<a
+  class="button button-primary"
+  href="mailto:contact@dollhousemcp.com?subject=DollhouseMCP%20Enterprise%20Inquiry"
+  
+>
+  Contact enterprise sales
+</a>
+
     
     <a class="chooser-text-link" href="../licensing.html">Explore architecture</a>
     
@@ -737,9 +816,16 @@
 <section class="showcase" id="bundle-calculator" aria-labelledby="calculator-heading">
   <div class="section-wrap reveal">
     
+
+
+
 <div
   class="bundle-calculator"
   data-bundle-calculator
+  data-default-interval="annual"
+  data-annual-badge="Annual billing"
+  data-monthly-badge="Monthly billing"
+  data-trial-days="30"
   data-two-discount="10"
   data-three-annual="52"
   data-three-monthly="65"
@@ -754,8 +840,8 @@
       <p class="eyebrow">Interactive bundle calculator</p>
       <h2 id="calculator-heading">Mix modules à la carte or bundle and save.</h2>
       <p class="section-subtle">
-        Pick 1 module at list price, combine any 2 modules for 10% off, or select all 3
-        for the Business Bundle at $52/seat/month billed annually.
+        Pick 1 module at list price, combine any 2 modules for 10% off, or select all
+        modules for the Business Bundle at $52/seat/month billed annually.
       </p>
 
       <fieldset class="calculator-fieldset">
@@ -763,6 +849,8 @@
         <div class="calculator-module-list">
           
             
+              
+              
               
               <label class="calculator-option" data-calc-option>
                 <input
@@ -774,14 +862,14 @@
                   data-plan-key="team"
                   data-price-annual="20"
                   data-price-monthly="25"
-                  data-status="live"
-                  data-status-label="Available now"
+                  data-status="early_access"
+                  data-status-label="Early access"
                   checked
                 />
                 <span class="calculator-option-main">
                   <span class="calculator-option-title">
                     <strong>DollhouseMCP Team</strong>
-                    <span class="status-badge status-live">Available now</span>
+                    <span class="status-badge status-early-access">Early access</span>
                   </span>
                   <span class="calculator-option-desc">Hosted portfolio sync, multi-device access, Gatekeeper permissions, and team collaboration.</span>
                 </span>
@@ -797,6 +885,8 @@
             
           
             
+              
+              
               
               <label class="calculator-option" data-calc-option>
                 <input
@@ -817,7 +907,7 @@
                     <strong>Dollhouse AI Supervision Gateway</strong>
                     <span class="status-badge status-early-access">Early access</span>
                   </span>
-                  <span class="calculator-option-desc">Deterministic Gatekeeper supervision, approval queues, and audit trails for autonomous AI agents.</span>
+                  <span class="calculator-option-desc">Deterministic Gatekeeper supervision, approval queues, and audit logs for autonomous AI agents.</span>
                 </span>
                 <span
                   class="calculator-option-price"
@@ -831,6 +921,8 @@
             
           
             
+              
+              
               
               <label class="calculator-option" data-calc-option>
                 <input
@@ -883,7 +975,8 @@
             inputmode="numeric"
             data-calc-seats
           />
-          <div class="calculator-presets" role="group" aria-label="Quick seat counts">
+          <fieldset class="calculator-presets">
+            <legend class="sr-only">Quick seat counts</legend>
             
             <button
               class="seat-preset"
@@ -925,7 +1018,7 @@
               100+
             </button>
             
-          </div>
+          </fieldset>
         </div>
       </div>
     </div>
@@ -935,7 +1028,7 @@
       <div class="panel-body">
         <div class="calc-tier-banner">
           <strong data-calc-tier-name>1 module — List pricing</strong>
-          <span class="status-badge status-neutral" data-calc-interval-badge>Annual billing (20% off)</span>
+          <span class="status-badge status-neutral" data-calc-interval-badge>Annual billing</span>
         </div>
 
         <div class="calc-totals">
@@ -963,25 +1056,29 @@
           </div>
         </dl>
 
-        <div class="callout calc-status-note" data-calc-status-note hidden></div>
+        <div class="callout calc-status-note" data-calc-status-note>
+          
+          Includes pre-release module availability: DollhouseMCP Team (Early access). Reserve early access when creating your workspace.
+          
+        </div>
 
         <div class="callout calc-enterprise-note" data-calc-enterprise-note hidden>
           <p>
-            <strong>100+ seats selected:</strong> Enterprise volume discounts, dedicated single-tenant hosting,
-            SAML SSO, and custom procurement terms are available.
+            <strong>100+ seats selected:</strong> Enterprise volume discounts, custom procurement terms, and dedicated
+            deployment planning are available via our sales team.
           </p>
         </div>
 
         <div class="calc-actions">
           <a
             class="button button-primary pricing-cta"
-            href="https://mcp.dollhousemcp.com/signup?plan=team&amp;interval=annual&amp;seats=10"
+            href="https://mcp.dollhousemcp.com/signup?plan=team&amp;interval=annual&amp;seats=10&amp;intent=early-access"
             data-calc-cta
           >
-            Continue with selected plan
+            Request early access (10 seats)
           </a>
           <p class="pricing-microcopy" data-calc-microcopy>
-            30-day free Pro trial available today with no credit card required.
+            Need an individual workspace first? Start a 30-day free Pro trial with no credit card required.
           </p>
         </div>
       </div>
@@ -1006,7 +1103,7 @@
       
       <article class="guarantee-card">
         <h3>Local Open Source (AGPL-3.0) is always free</h3>
-        <p>Run the open-source MCP server locally forever with zero usage metering, zero feature lockouts, and no account required.</p>
+        <p>Run the open-source MCP server locally without usage metering, feature lockouts, or mandatory account sign-up.</p>
       </article>
       
       <article class="guarantee-card">
@@ -1016,12 +1113,12 @@
       
       <article class="guarantee-card">
         <h3>Bring your own keys for worker agents</h3>
-        <p>Connect your own model provider keys for agent execution. DollhouseMCP never adds per-token markups to your LLM spend.</p>
+        <p>Connect your own model provider keys for agent execution. DollhouseMCP does not add per-token markups to your LLM spend.</p>
       </article>
       
       <article class="guarantee-card">
-        <h3>30-day grace period and always-on export</h3>
-        <p>Your elements belong to you. Export your entire portfolio in readable open formats anytime, with a 30-day billing grace period.</p>
+        <h3>30-day transition grace and portable export</h3>
+        <p>Your elements stay yours in open formats. Paid workspaces include a 30-day grace window to export your portfolio if a subscription ends.</p>
       </article>
       
     </div>
@@ -1030,16 +1127,17 @@
 
 <section class="prose" id="enterprise" aria-labelledby="enterprise-heading">
   <p class="eyebrow">Enterprise &amp; procurement</p>
-  <h2 id="enterprise-heading">Need 100+ seats, dedicated hosting, or custom commercial terms?</h2>
+  <h2 id="enterprise-heading">Need 100+ seats, dedicated planning, or custom commercial terms?</h2>
   <p>
-    Organizations deploying DollhouseMCP and Dollhouse AI Supervision Gateway at scale can choose single-tenant or
-    dedicated infrastructure, SAML SSO and SCIM provisioning, custom audit retention, and negotiated SLAs.
+    Organizations deploying DollhouseMCP and Dollhouse AI Supervision Gateway at scale can work directly with our team
+    on volume contracts, custom retention policies, procurement paperwork, and Enterprise roadmap capabilities including
+    dedicated single-tenant hosting, SAML SSO, and SCIM provisioning.
   </p>
 
   <div class="callout callout-inline reveal">
     <p>
-      Questions about volume pricing, dedicated deployment, or Hosted SaaS Terms of Service? Talk directly with our team
-      or review <a href="../licensing.html">Licensing</a> and
+      Questions about volume pricing, Enterprise roadmap timelines, or Hosted SaaS Terms of Service? Talk directly with
+      our team or review <a href="../licensing.html">Licensing</a> and
       <a href="../terms/">Terms of Service</a>.
     </p>
     <div class="callout-actions">
@@ -1074,8 +1172,9 @@
   </p>
 </footer>
 
-    <script src="../assets/js/site.js?v=20261201a" defer></script>
-    <script src="../assets/js/pricing-chooser.js?v=20261201a" defer></script>
+    <script src="../assets/js/site.js" defer></script>
+    <script src="../assets/js/pricing-calc.js?v=20261202a" defer></script>
+    <script src="../assets/js/pricing-chooser.js?v=20261202a" defer></script>
     
   </body>
 </html>

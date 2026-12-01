@@ -7,7 +7,7 @@
     <!-- Meta-tag CSP is a fallback for GitHub Pages; frame-ancestors is enforced via _headers, not here. -->
     <meta
       http-equiv="Content-Security-Policy"
-      content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: https:; font-src 'self'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests"
+      content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data: https:; font-src 'self'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests"
     />
     <meta http-equiv="X-Content-Type-Options" content="nosniff" />
     <meta http-equiv="X-Frame-Options" content="DENY" />
@@ -37,7 +37,7 @@
     <link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png" />
     <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png" />
     <link rel="alternate" type="application/rss+xml" title="DollhouseMCP Blog Feed" href="blog/feed.xml" />
-    <link rel="stylesheet" href="assets/css/atelier.css?v=20261201a" />
+    <link rel="stylesheet" href="assets/css/atelier.css?v=20261202a" />
   </head>
   <body>
     <div class="page-noise" aria-hidden="true"></div>
@@ -86,7 +86,7 @@
                 <strong>AI Supervision Gateway</strong>
                 <span class="status-badge status-early-access">Early access</span>
               </span>
-              <span class="products-menu-tagline">Deterministic Gatekeeper supervision, approval queues, and audit trails for autonomous AI agents.</span>
+              <span class="products-menu-tagline">Deterministic Gatekeeper supervision, approval queues, and audit logs for autonomous AI agents.</span>
             </a>
           
         
@@ -108,7 +108,7 @@
                 <strong>Enterprise</strong>
                 <span class="status-badge status-live">Available now</span>
               </span>
-              <span class="products-menu-tagline">100+ seats, dedicated or single-tenant deployment, custom SLAs, and enterprise procurement.</span>
+              <span class="products-menu-tagline">100+ seats, dedicated deployment planning, custom SLAs, and enterprise procurement.</span>
             </a>
           
         
@@ -169,6 +169,7 @@
   </div>
 </section>
 
+
 <section class="motif-band motif-band-install" id="choose-your-path" aria-labelledby="compare-heading">
   <div class="section-wrap">
     <div class="motif-strip reveal" aria-hidden="true">
@@ -195,53 +196,54 @@
           <thead>
             <tr>
               <th scope="col">Capability</th>
-              <th scope="col">Hosted Platform <span class="status-badge status-live">Recommended</span></th>
-              <th scope="col">Local Open Source <span class="status-badge status-neutral">AGPL-3.0</span></th>
+              <th scope="col">Hosted Platform <span class="status-badge status-live">Fastest cloud setup</span></th>
+              <th scope="col">Local Open Source <span class="status-badge status-neutral">Full local control &middot; AGPL-3.0</span></th>
             </tr>
           </thead>
           <tbody>
             
             <tr>
               <th scope="row">Where data lives</th>
-              <td>Encrypted hosted workspace with always-on portable export.</td>
+              <td>Encrypted hosted workspace with portable open-format export.</td>
               <td>Plain files in your local portfolio on disk, with optional GitHub backup.</td>
             </tr>
             
             <tr>
               <th scope="row">Multi-device sync</th>
-              <td>Automatic real-time sync across laptops, desktops, and MCP clients.</td>
+              <td>Automatic sync across laptops, desktops, and connected MCP clients.</td>
               <td>Manual or Git-managed sync between machines.</td>
             </tr>
             
             <tr>
               <th scope="row">Hosted permission hooks & audit</th>
-              <td>Centralized permission hooks, approval queues, and retained audit history.</td>
+              <td>Hosted permission hooks, workspace history, and approval queues (with Team & Supervision Gateway).</td>
               <td>Local Gatekeeper checks per machine; local logs only.</td>
             </tr>
             
             <tr>
               <th scope="row">Team & org policies</th>
-              <td>Shared team libraries, role controls, and org-wide policy enforcement.</td>
+              <td>Shared team libraries, role controls, and org-wide policies (Team early access).</td>
               <td>Individual or self-managed configuration.</td>
             </tr>
             
             <tr>
               <th scope="row">Maintenance & updates</th>
-              <td>Managed runtime, zero-downtime updates, and automated backups.</td>
-              <td>You manage Node.js, package upgrades, and backups.</td>
+              <td>Managed cloud runtime, updates, and workspace backups.</td>
+              <td>You manage Node.js, package upgrades, and local backups.</td>
             </tr>
             
             <tr>
               <th scope="row">License & pricing</th>
               <td>Hosted SaaS Terms of Service — Free tier & 30-day no-card Pro trial.</td>
-              <td>AGPL-3.0-or-later — always free, never metered.</td>
+              <td>AGPL-3.0-or-later — free to run locally, never metered.</td>
             </tr>
             
           </tbody>
         </table>
       </div>
 
-      <div class="chooser-actions" role="group" aria-label="Choose a deployment path">
+      <fieldset class="chooser-actions">
+        <legend class="sr-only">Choose a deployment path</legend>
         <button
           class="button button-primary chooser-trigger"
           type="button"
@@ -250,7 +252,7 @@
           aria-expanded="false"
           aria-controls="chooser-panel-hosted"
         >
-          Choose Hosted Platform (Recommended)
+          Choose Hosted Platform (Cloud sync)
         </button>
         <button
           class="button button-secondary chooser-trigger"
@@ -262,17 +264,16 @@
         >
           Choose Local Open Source (AGPL)
         </button>
-      </div>
+      </fieldset>
 
       <p class="chooser-empty" data-chooser-empty>
         Select <strong>Hosted Platform</strong> or <strong>Local Open Source</strong> above to reveal setup steps for your chosen path.
       </p>
 
-      <div
+      <section
         class="chooser-panel chooser-panel-hosted"
         id="chooser-panel-hosted"
         data-chooser-panel="hosted"
-        role="region"
         aria-labelledby="chooser-hosted-heading"
         tabindex="-1"
         hidden
@@ -281,8 +282,8 @@
           <p class="eyebrow">Hosted Platform</p>
           <h3 id="chooser-hosted-heading">Start free on the Hosted Platform — no credit card required.</h3>
           <p>
-            Create a permanent Free Hosted account or try Pro free for 30 days with encrypted multi-device sync,
-            hosted Gatekeeper permission hooks, audit history, and always-on portfolio export.
+            Create a permanent Free Hosted account or try Pro free for 30 days with encrypted
+            multi-device sync, hosted Gatekeeper permission hooks, workspace history, and portable portfolio export.
           </p>
           <div class="chooser-cta-row">
             <a
@@ -293,7 +294,7 @@
             </a>
             <a
               class="button button-secondary"
-              href="https://mcp.dollhousemcp.com/signup?plan=free&amp;interval=monthly"
+              href="https://mcp.dollhousemcp.com/signup?plan=free&amp;interval=annual"
             >
               Start with Free Hosted
             </a>
@@ -305,13 +306,12 @@
             Already have an account? <a href="https://mcp.dollhousemcp.com/console">Sign in to the console</a>.
           </p>
         </div>
-      </div>
+      </section>
 
-      <div
+      <section
         class="chooser-panel chooser-panel-local"
         id="chooser-panel-local"
         data-chooser-panel="local"
-        role="region"
         aria-labelledby="chooser-local-heading"
         tabindex="-1"
         hidden
@@ -320,7 +320,7 @@
           <p class="eyebrow">Local Open Source (AGPL-3.0-or-later)</p>
           <h3 id="chooser-local-heading">Launch the guided local installer.</h3>
           <p>
-            Always free, never metered, and runs completely on your own machine. Copy this command into a terminal
+            Free to run locally, never metered, and runs completely on your own machine. Copy this command into a terminal
             to open the local web flow for Claude Desktop, Claude Code, Cursor, VS Code, Codex, Gemini CLI, and other MCP clients.
           </p>
           <div class="install-code-block">
@@ -342,15 +342,25 @@
             or review <a href="licensing.html">Local AGPL vs. Hosted licensing</a>.
           </p>
         </div>
-      </div>
+      </section>
 
       <noscript>
         <div class="callout chooser-noscript">
           <p>
-            JavaScript is disabled. Review hosted plans on the <a href="pricing/">Pricing page</a>
-            or view local installation instructions in the
-            <a href="https://github.com/DollhouseMCP/mcp-server/blob/main/docs/guides/quick-start.md">GitHub quick-start guide</a>.
+            <strong>JavaScript is disabled.</strong> Choose your setup directly:
           </p>
+          <ul>
+            <li>
+              <strong>Hosted Platform:</strong>
+              <a href="https://mcp.dollhousemcp.com/signup?plan=pro&amp;interval=annual">Start free 30-day Pro trial (no card required)</a>
+              or compare tiers on the <a href="pricing/">Pricing page</a>.
+            </li>
+            <li>
+              <strong>Local Open Source (AGPL-3.0):</strong> Run
+              <code>npx @dollhousemcp/mcp-server@latest --web</code> in your terminal or read the
+              <a href="https://github.com/DollhouseMCP/mcp-server/blob/main/docs/guides/quick-start.md">GitHub quick-start guide</a>.
+            </li>
+          </ul>
         </div>
       </noscript>
     </div>
@@ -532,8 +542,9 @@
   </p>
 </footer>
 
-    <script src="assets/js/site.js?v=20261201a" defer></script>
-    <script src="assets/js/pricing-chooser.js?v=20261201a" defer></script>
+    <script src="assets/js/site.js" defer></script>
+    <script src="assets/js/pricing-calc.js?v=20261202a" defer></script>
+    <script src="assets/js/pricing-chooser.js?v=20261202a" defer></script>
     
   </body>
 </html>

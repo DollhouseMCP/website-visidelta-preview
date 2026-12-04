@@ -4,12 +4,12 @@
 # Note: agent-manifest.txt is an emerging proposal, not yet a finalized standard.
 # This file should be reviewed and updated when a stable spec is published.
 # Site: https://dollhousemcp.com
-# Last updated: 2026-12-02
+# Last updated: 2026-12-04
 
 ## Identity
 
 name: DollhouseMCP
-organization: Dollhouse Research (DollhouseMCP Inc.)
+organization: Dollhouse Research (Dollhouse MCP Inc.)
 site: https://dollhousemcp.com
 contact: contact@dollhousemcp.com
 type: open-source-project-documentation

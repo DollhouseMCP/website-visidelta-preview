@@ -105,6 +105,11 @@
     "route": "/pricing.html"
   },
   {
+    "id": "3374f53220a7",
+    "file": "security/index.html",
+    "route": "/security"
+  },
+  {
     "id": "f0dcaeda74cc",
     "file": "terms.html",
     "route": "/terms.html"

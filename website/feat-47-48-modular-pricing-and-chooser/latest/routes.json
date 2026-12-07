@@ -105,9 +105,19 @@
     "route": "/pricing.html"
   },
   {
+    "id": "f6465b3237de",
+    "file": "privacy.html",
+    "route": "/privacy.html"
+  },
+  {
     "id": "3374f53220a7",
     "file": "security/index.html",
     "route": "/security"
+  },
+  {
+    "id": "fc0fa0c9eeef",
+    "file": "subprocessors.html",
+    "route": "/subprocessors.html"
   },
   {
     "id": "f0dcaeda74cc",

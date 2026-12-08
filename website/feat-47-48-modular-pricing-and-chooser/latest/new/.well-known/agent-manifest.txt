@@ -4,7 +4,7 @@
 # Note: agent-manifest.txt is an emerging proposal, not yet a finalized standard.
 # This file should be reviewed and updated when a stable spec is published.
 # Site: https://dollhousemcp.com
-# Last updated: 2026-12-07
+# Last updated: 2026-12-08
 
 ## Identity
 
